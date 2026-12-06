@@ -1,0 +1,156 @@
+/* General website styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #172b4d;
+    line-height: 1.6;
+}
+
+/* Website header */
+header {
+    background-color: #142a4c;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Welcome section */
+.hero {
+    background-color: #142a4c;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #4c8bf5;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Main content */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+#subjects h2,
+.tip-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Search box */
+#search {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccd4e0;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Subject cards */
+.subject-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.subject-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000010;
+    border-left: 5px solid #4c8bf5;
+}
+
+.subject-card h3 {
+    margin-top: 0;
+    color: #2458a6;
+}
+
+/* Study tip */
+.tip-section {
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #2458a6;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover,
+.button:hover {
+    background-color: #173d79;
+}
+
+/* Footer */
+footer {
+    background-color: #142a4c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Adjust the website for phones */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .subject-container {
+        grid-template-columns: 1fr;
+    }
+}
